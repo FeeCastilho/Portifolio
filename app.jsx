@@ -74,7 +74,6 @@ function Terminal({ t, lang }) {
             <span className="prompt">fernando@shell ~ $</span>
             <input
               ref={inputRef}
-              autoFocus
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder={t.contact.placeholder}
